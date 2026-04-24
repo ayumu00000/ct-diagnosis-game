@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "dicomFolder": "/sample-1",
+    "sliceCount": 225,
+    "keySlice": 112,
+    "correctAnswers": ["肺炎 (Pneumonia)"],
+    "options": ["肺炎 (Pneumonia)", "肺結核 (Tuberculosis)", "肺がん (Lung Cancer)", "正常 (Normal)"],
+    "explanation": "右肺中葉に浸潤影（白い影）を認めます。エアーブロンコグラム（空気を含んだ気管支が透けて見える像）も散見されます。典型的な細菌性肺炎の所見です。",
+    "hint": "画像の左側（実際の右肺）の中ほどに、ぼんやりとした白い影があります。"
+  },
+  {
+    "id": "2",
+    "dicomFolder": "/sample-1",
+    "sliceCount": 225,
+    "keySlice": 150,
+    "correctAnswers": ["肺がん (Lung Cancer)"],
+    "options": ["肺炎 (Pneumonia)", "気胸 (Pneumothorax)", "肺がん (Lung Cancer)", "正常 (Normal)"],
+    "explanation": "左肺上葉に境界明瞭な結節影を認めます。スピキュラ（金平糖のようなトゲトゲ）を伴っており、悪性を疑う所見です。",
+    "hint": "画像の右側（実際の左肺）に、丸くて硬そうな白い塊があります。"
+  },
+  {
+    "id": "3",
+    "dicomFolder": "/sample-1",
+    "sliceCount": 225,
+    "keySlice": 80,
+    "correctAnswers": ["正常 (Normal)"],
+    "options": ["肺炎 (Pneumonia)", "肺気腫 (Emphysema)", "肺がん (Lung Cancer)", "正常 (Normal)"],
+    "explanation": "明らかな浸潤影や結節影を認めません。肺野の濃度も均一であり、正常範囲内と考えられます。",
+    "hint": "特に目立つ白い影や黒い穴はなく、左右対称できれいです。"
+  }
+]
